@@ -1,7 +1,7 @@
-# Inventio Lite v4
+# MCModularesInventario
 Inventio Lite es un sistema de Inventario y Ventas de proposito general desarrollado con PHP y MySQL.
 
-## Modulos
+## Barra de Menu
 - Productos
 - Categorias
 - Caja
@@ -10,11 +10,7 @@ Inventio Lite es un sistema de Inventario y Ventas de proposito general desarrol
 - Inventario
 - Usuarios
 
-## Update v4 2023
-- Se actualizo la Plantilla Principal por Core UI v4
-
-
-## Instalacion
+## Instalacion de forma local
 Para instalar el Sistema Requieres Apache+PHP+MySQL o tener instalado el XAMPP/LAMPP
 
 1. Primero debes descargar este repositorio y colocarlo en tu carpeta htdocs o /var/www/ segun sea el caso.
@@ -26,6 +22,3 @@ Para instalar el Sistema Requieres Apache+PHP+MySQL o tener instalado el XAMPP/L
     Password: admin
 6. DIsfrutar el sistema
 
-## Mas informacion
-Encuentra mas informacion, instrucciones y demos en el siguiente link.
-Link: http://evilnapsis.com/2015/07/11/inventio-lite-sistema-de-inventario-y-ventas/

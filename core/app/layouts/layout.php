@@ -16,7 +16,7 @@
     <meta name="description" content="CoreUI - Open Source Bootstrap Admin Template">
     <meta name="author" content="Łukasz Holeczek">
     <meta name="keyword" content="Bootstrap,Admin,Template,Open,Source,jQuery,CSS,HTML,RWD,Dashboard">
-    <title>Inventio Lite</title>
+    <title>Inventario de Bodega</title>
     <link rel="apple-touch-icon" sizes="57x57" href="assets/favicon/apple-icon-57x57.png">
     <link rel="apple-touch-icon" sizes="60x60" href="assets/favicon/apple-icon-60x60.png">
     <link rel="apple-touch-icon" sizes="72x72" href="assets/favicon/apple-icon-72x72.png">
@@ -54,9 +54,13 @@
 <div class="card-group d-block d-md-flex row">
 <div class="card col-md-12 p-4 mb-0">
 <div class="card-body">
-<h1>INVENTIO <b>LITE</b></h1>
+  <div style="text-align: center;">
+    <img src="storage/products/MCLOGO.png" alt="Logo MC Modulares" style="width: 300px; height: auto; margin-bottom: -40px;">
+</div style="text-align: right;">
+<h1> SISTEMA DE INVENTARIO <br> <b>MC MODULARES</b></h1>
 <br>
-<p class="text-medium-emphasis">Iniciar Sesion al Sistema</p>
+  
+<p class="text-medium-emphasis">INICIO DE SESION</p>
 <form method="post" action="./?action=processlogin">
 <div class="input-group mb-3"><span class="input-group-text">
 <svg class="icon">
@@ -97,7 +101,8 @@
 <div class="sidebar-brand d-none d-md-flex">
 <div class="sidebar-brand-full" width="118" height="46" alt="CoreUI Logo">
 
-<h4><a href="./" style="color: white;">INVENTIO<b>LITE</b></a></h4>
+<h4><a href="./" style="color: grey;"><div style="text-align: center;">
+    <img src="storage/products/MCLOGO1.png" alt="Logo MC Modulares" style="width: 150px; height: auto; margin-bottom: -40px;"></a></h4>
 
 </div>
 <div class="sidebar-brand-narrow" width="46" height="46" alt="CoreUI Logo">
@@ -148,7 +153,7 @@
         <li class="nav-group"><a class="nav-link nav-group-toggle" href="#">
             <svg class="nav-icon">
               <use xlink:href="vendors/@coreui/icons/svg/free.svg#cil-storage"></use>
-            </svg> INVENTARIO</a>
+            </svg> INVENTARIO DE BODEGA</a>
           <ul class="nav-group-items">
             <li class="nav-item"><a class="nav-link" href="./?view=inventary"><span class="nav-icon"></span> INVENTARIO</a></li>
             <li class="nav-item"><a class="nav-link" href="./?view=re"><span class="nav-icon"></span> HACER COMPRA  </a></li>
@@ -219,11 +224,11 @@
           </ul>
           <ul class="header-nav ms-3">
             <li class="nav-item dropdown"><a class="nav-link py-0" data-coreui-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
-                <div class="avatar avatar-md"><img class="avatar-img" src="assets/img/user.png" alt="user@email.com"></div>
+                <div class="avatar avatar-md"><img class="avatar-img" src="assets/img/user.avif" alt="user@email.com"></div>
               </a>
               <div class="dropdown-menu dropdown-menu-end pt-0">
                 <div class="dropdown-header bg-light py-2">
-                  <div class="fw-semibold">Account</div>
+                  <div class="fw-semibold">CUENTA</div>
                 </div><a class="dropdown-item" href="#">
                   <svg class="icon me-2">
                     <use xlink:href="vendors/@coreui/icons/svg/free.svg#cil-settings"></use>
@@ -231,7 +236,7 @@
                 <div class="dropdown-divider"></div><a class="dropdown-item" href="./logout.php">
                   <svg class="icon me-2">
                     <use xlink:href="vendors/@coreui/icons/svg/free.svg#cil-account-logout"></use>
-                  </svg> Logout </a>
+                  </svg> SALIR </a>
               </div>
             </li>
           </ul>
@@ -256,8 +261,7 @@
         </div>
       </div>
       <footer class="footer">
-        <div><a href="https://evilnapsis.com/">Evilnapsis </a> © 2023.</div>
-        <div class="ms-auto">Version <b>4.1</b></div> 
+        <div><a href="https://www.instagram.com/mc_modulares_ec/">MC MODULARES ECUADOR </a> @mc_modulares_ec</div>
       </footer>
     </div>
     <?php endif; ?>
